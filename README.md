@@ -280,5 +280,14 @@ Spring Actuator provides monitoring endpoints:
 - `/actuator/metrics` - Application metrics
 - `/actuator/info` - Application information
 
+## Postman Collection
 
+A ready-to-use Postman collection is provided to quickly exercise all APIs:
+
+- **File**: `postman/Ecommerce_API.postman_collection.json`
+- **How to use**:
+  1. Open Postman → *Import* → *File*.
+  2. Select `postman/Ecommerce_API.postman_collection.json`.
+  3. Set the `{{baseUrl}}` variable to `http://localhost:8080`.
+  4. Call one of the `Login` requests and copy the JWT into the `{{token}}` variable to authorize secured endpoints.
 
